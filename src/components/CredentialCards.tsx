@@ -53,9 +53,7 @@ export function CredentialCards() {
                                 border: isExpanded
                                     ? `1.5px solid ${accentColor}`
                                     : "1px solid #F2F2F2",
-                                backgroundColor: isExpanded
-                                    ? `${accentColor}0D`
-                                    : "transparent",
+                                backgroundColor: isExpanded ? "#F2F2F2" : "#FFFFFF",
                             }}
                         >
                             <div className="flex items-center gap-3">
@@ -71,10 +69,10 @@ export function CredentialCards() {
                                 ) : (
                                     <Image
                                         src="/assets/Claude_Partner_Network_Crescitech.png"
-                                        alt="Logo Claude Partner Network - Anthropic"
-                                        width={44}
-                                        height={44}
-                                        className="rounded-lg object-contain flex-shrink-0"
+                                        alt="Claude Partner Network - Programa oficial de parceiros Anthropic"
+                                        width={160}
+                                        height={48}
+                                        style={{ objectFit: "contain" }}
                                     />
                                 )}
                                 <div>
